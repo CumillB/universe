@@ -1,0 +1,13 @@
+{
+  "name": "drafting-board-server",
+  "version": "1.0.0",
+  "description": "Realtime collaborative board server — no external dependencies required.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "ISC"
+}
